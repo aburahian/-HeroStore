@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { useParams } from "react-router";
 import useAppData from "../Hook/useAppData";
 import { Download, Star, MessageSquare } from "lucide-react";
@@ -10,12 +10,16 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
+import { toast } from "react-toastify";
+import { updatedInstallationData } from "../utils/localData,js";
+
 
 const AppDetails = () => {
   const { id } = useParams();
   const { appData, loading } = useAppData();
+  const [installed, setInstalled] = useState(false);
   const app = appData.find((ap) => String(ap.id) === id);
-  console.log(app);
+
   if (loading) return <p>Loading.......</p>;
   if (!app && !loading)
     return <p className="text-center py-10 text-red-500">App not found.</p>;
@@ -31,7 +35,11 @@ const AppDetails = () => {
     ratingAvg,
     ratings,
   } = app || {};
-
+  const handleInstall = () => {
+    setInstalled(true);
+    toast.success(`${app.title} installed successfully!`);
+    updatedInstallationData(app)
+  };
   return (
     <div className="bg-[#e0dfdf]">
       <div className="max-w-7xl mx-auto pb-8">
@@ -75,8 +83,12 @@ const AppDetails = () => {
                 </div>
               </div>
 
-              <button className="mt-4 px-6 py-2 bg-green-600 text-white font-semibold rounded-lg hover:bg-green-700 transition">
-                Install Now ({size} MB)
+              <button
+                onClick={() => handleInstall()}
+                disabled={installed}
+                className="mt-4 px-6 py-2 bg-green-600 text-white font-semibold rounded-lg hover:bg-green-700 transition"
+              >
+                 {installed ? "Installed" : "Install Now"} ({size} MB)
               </button>
             </div>
           </div>

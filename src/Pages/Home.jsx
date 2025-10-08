@@ -20,7 +20,7 @@ const Home = () => {
             Explore All Trending Apps on the Market developed by us
           </p>
         </div>
-        <div className="grid grid-cols-4 gap-8 mx-7">
+        <div className="grid md:grid-cols-4 gap-8 mx-7">
           {sliceAppData.map((app) => (
             <AppCards key={app.id} app={app}></AppCards>
           ))}

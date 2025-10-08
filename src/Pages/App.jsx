@@ -7,9 +7,9 @@ const App = () => {
   const [search, setSearch] = useState("");
   const trim = search.trim().toLocaleLowerCase();
   const searchApp = trim
-    ? appData.filter((app) => app?.title?.toLocaleLowerCase().includes(trim))
+    ? appData?.filter((app) => app?.title?.toLocaleLowerCase().includes(trim))
     : appData;
-      if (loading) return <p className="text-center py-10 text-xl">Loading...</p>;
+  if (loading) return <p className="text-center py-10 text-xl">Loading...</p>;
   if (error) return <p className="text-center py-10 text-red-600">{error}</p>;
   return (
     <div className=" bg-[#e0dfdf] pb-7">
@@ -53,10 +53,10 @@ const App = () => {
             </label>
           </div>
         </div>
-        <div className="grid grid-cols-4 gap-4">
-          {searchApp.length === "0" ? (
-            <p className="flex justify-center items-center text-3xl font-bold">
-              App Not Found
+        <div className="grid md:grid-cols-4 gap-4  mx-7">
+          {searchApp.length === 0 ? (
+            <p className="col-span-full text-center text-3xl font-bold text-gray-600">
+              No App Found
             </p>
           ) : (
             searchApp.map((app) => <AppCards key={app.id} app={app}></AppCards>)
