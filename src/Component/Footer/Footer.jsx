@@ -4,8 +4,8 @@ import React from "react";
 const Footer = () => {
   return (
     <div>
-      <footer className="bg-black text-white py-8">
-        <div className="flex justify-center items-center space-x-16">
+      <footer className="bg-black text-white py-8 pl-4">
+        <div className=" flex justify-center  items-center space-x-2.5 md:space-x-16">
           <a className="bg-white text-black p-3 rounded-full hover:bg-gray-700 hover:text-white transition">
             <Facebook></Facebook>
           </a>
@@ -52,6 +52,12 @@ const Footer = () => {
           </ul>
         </div>
       </footer>
+      <div className="bg-[#0a0a0a] py-3 text-center text-white text-xs">
+        <p>
+          Copyright © {new Date().getFullYear()} | Designed by{" "}
+          <span className=" font-semibold">Abu Rahian</span>
+        </p>
+      </div>
     </div>
   );
 };
