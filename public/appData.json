@@ -1,10 +1,10 @@
 [
   {
-    "image": "https://i.ibb.co.com/XZ8mRDYb/KPy-PKBI2-Ptyk-S4-U4v93y-Vt-Xqo-LE.png",
+    "id": 1,
     "title": "SuperApp",
     "companyName": "TechCorp",
-    "id": 1,
-    "description": "An app to simplify your daily tasks.",
+    "image": "https://i.ibb.co.com/XZ8mRDYb/KPy-PKBI2-Ptyk-S4-U4v93y-Vt-Xqo-LE.png",
+    "description": "SuperApp is your all-in-one productivity companion, designed to simplify and streamline your daily routine. Whether you're managing personal tasks, professional deadlines, or household chores, SuperApp brings everything together in one intuitive interface. Create to-do lists, set reminders, and organize your calendar with just a few taps. The app supports recurring tasks, priority tagging, and smart notifications that adapt to your schedule. Need to jot down quick notes or ideas? SuperApp includes a built-in note editor with voice input and cloud sync. Its minimalist design ensures fast performance even on low-end devices, making it accessible to everyone. You can customize themes, enable dark mode, and integrate with other productivity tools like Google Calendar or Outlook. SuperApp also features a dashboard that shows your daily progress, upcoming tasks, and motivational quotes to keep you focused. With 15,000 downloads and a solid 4.2 average rating, it’s trusted by users who value simplicity and efficiency.",
     "size": 25,
     "reviews": 120,
     "ratingAvg": 4.2,
@@ -18,11 +18,11 @@
     ]
   },
   {
-    "image": "https://i.ibb.co.com/QvLGVzDR/d1e1d9bd-9da8-4549-83e0-7958b2d65b5e.jpg",
+    "id": 2,
     "title": "PhotoMaster",
     "companyName": "ImageSoft",
-    "id": 2,
-    "description": "Edit and enhance your photos with ease.",
+    "image": "https://i.ibb.co.com/QvLGVzDR/d1e1d9bd-9da8-4549-83e0-7958b2d65b5e.jpg",
+    "description": "PhotoMaster is a powerful photo editing app that transforms your mobile device into a creative studio. Whether you're a casual photographer or a professional content creator, PhotoMaster offers everything you need to enhance your images with ease. Apply stunning filters, adjust brightness and contrast, and remove blemishes with AI-powered tools. The app supports high-resolution editing and exports, perfect for social media, portfolios, or printing. You can crop, rotate, and resize images with precision, or use smart auto-enhance for quick fixes. PhotoMaster includes background removal, object cloning, and layer-based editing for advanced users. Its intuitive interface makes it easy for beginners to get started, while offering depth for pros. Batch editing lets you apply changes to multiple photos at once, saving time and effort. With 34,000 downloads and a stellar 4.7 rating, it’s one of the most trusted photo apps on the market.",
     "size": 40,
     "reviews": 240,
     "ratingAvg": 4.7,
@@ -36,11 +36,11 @@
     ]
   },
   {
-    "image": "https://i.ibb.co.com/278xs1Cb/03-KY3nf1e1o-My73yh-Jteg-Ck-1-fit-scale-size-1028x578-v1604092100.jpg",
+    "id": 3,
     "title": "FitTrack",
     "companyName": "HealthPlus",
-    "id": 3,
-    "description": "Track your fitness goals and progress.",
+    "image": "https://i.ibb.co.com/278xs1Cb/03-KY3nf1e1o-My73yh-Jteg-Ck-1-fit-scale-size-1028x578-v1604092100.jpg",
+    "description": "FitTrack is your personal fitness companion, designed to help you set, track, and achieve your health goals. Whether you're aiming to lose weight, build muscle, or simply stay active, FitTrack provides the tools and motivation you need. Log your workouts, count calories, and monitor hydration with easy-to-use trackers. The app supports step counting, sleep analysis, and heart rate monitoring via wearable integration. Set custom goals for daily activity, and receive reminders to stay on track. FitTrack includes guided workouts for cardio, strength, yoga, and stretching. You can view progress charts, weekly summaries, and milestone badges to celebrate your achievements. With 27,000 downloads and a 4.4 average rating, FitTrack is trusted by health-conscious users worldwide.",
     "size": 30,
     "reviews": 180,
     "ratingAvg": 4.4,
@@ -54,11 +54,11 @@
     ]
   },
   {
-    "image": "https://i.ibb.co.com/ZzN9X9vZ/gamezone.jpg",
+    "id": 4,
     "title": "GameZone",
     "companyName": "FunPlay",
-    "id": 4,
-    "description": "Play trending games and compete with friends.",
+    "image": "https://i.ibb.co.com/ZzN9X9vZ/gamezone.jpg",
+    "description": "GameZone is your gateway to mobile gaming excitement. Discover trending games, join multiplayer battles, and climb global leaderboards. The app curates new releases and hidden gems across genres like action, puzzle, and strategy. You can create a gamer profile, earn achievements, and share gameplay clips with friends. GameZone also features daily challenges and seasonal events to keep things fresh. Its social features make it perfect for competitive and casual players alike. With 50,000 downloads and 300 reviews, it’s a vibrant hub for mobile gamers.",
     "size": 60,
     "reviews": 300,
     "ratingAvg": 4.1,
@@ -72,11 +72,11 @@
     ]
   },
   {
-    "image": "https://i.ibb.co.com/35NZD9Cn/images-q-tbn-ANd9-Gc-Tom8-Hsts8-ERLXCXAto-Ee-SCSYB7-MPOKVXx-NA-s.jpg",
+    "id": 5,
     "title": "LearnMate",
     "companyName": "EduTech",
-    "id": 5,
-    "description": "Learn anything, anywhere, anytime.",
+    "image": "https://i.ibb.co.com/35NZD9Cn/images-q-tbn-ANd9-Gc-Tom8-Hsts8-ERLXCXAto-Ee-SCSYB7-MPOKVXx-NA-s.jpg",
+    "description": "LearnMate makes education accessible and engaging for all ages. Choose from thousands of lessons in math, science, history, coding, and more. Each course includes interactive quizzes, video tutorials, and progress tracking. You can study offline, bookmark topics, and earn certificates for completed modules. LearnMate supports multiple languages and accessibility features for inclusive learning. Teachers can create custom assignments and monitor student progress. With a 4.5 rating and 22,000 downloads, it’s a trusted tool for lifelong learners.",
     "size": 35,
     "reviews": 150,
     "ratingAvg": 4.5,
@@ -89,12 +89,13 @@
       { "name": "5 star", "count": 58 }
     ]
   },
+
   {
-    "image": "https://i.ibb.co.com/WvVXSJSy/shopeasy.jpg",
+    "id": 6,
     "title": "ShopEasy",
     "companyName": "RetailX",
-    "id": 6,
-    "description": "Online shopping made simple and fast.",
+    "image": "https://i.ibb.co.com/WvVXSJSy/shopeasy.jpg",
+    "description": "ShopEasy is your go-to app for fast, reliable, and enjoyable online shopping. Whether you're browsing fashion, electronics, groceries, or gifts, ShopEasy offers a seamless experience with thousands of products at your fingertips. The app features smart search, personalized recommendations, and lightning-fast checkout. You can track orders in real-time, save favorite items, and receive alerts for price drops and flash sales. ShopEasy also supports multiple payment methods, including mobile wallets and cash on delivery. With a sleek interface and optimized performance, it’s perfect for both casual shoppers and deal hunters. The app includes customer reviews, seller ratings, and secure transactions to ensure trust and transparency. With over 60,000 downloads and a 4.6 average rating, ShopEasy is a top choice for mobile commerce.",
     "size": 45,
     "reviews": 400,
     "ratingAvg": 4.6,
@@ -108,11 +109,11 @@
     ]
   },
   {
-    "image": "https://i.ibb.co.com/BKVcCFfF/megaphone-news-icon-latest-updates-vector-27436824.jpg",
+    "id": 7,
     "title": "NewsFlash",
     "companyName": "MediaHub",
-    "id": 7,
-    "description": "Get the latest news instantly.",
+    "image": "https://i.ibb.co.com/BKVcCFfF/megaphone-news-icon-latest-updates-vector-27436824.jpg",
+    "description": "NewsFlash delivers breaking news and trending stories straight to your device. Stay informed with real-time updates across categories like politics, sports, entertainment, business, and technology. The app features a customizable feed, allowing you to follow topics and regions that matter most to you. With push notifications for major headlines and live coverage of events, NewsFlash ensures you never miss a beat. It includes multimedia content such as videos, infographics, and expert analysis. You can bookmark articles, share stories, and explore curated editor picks. Lightweight and fast, NewsFlash is ideal for users who want instant access to credible news sources. With 18,000 downloads and a 4.0 rating, it’s a trusted companion for staying current.",
     "size": 20,
     "reviews": 100,
     "ratingAvg": 4.0,
@@ -126,11 +127,11 @@
     ]
   },
   {
-    "image": "https://i.ibb.co.com/TDDrXtpy/images-q-tbn-ANd9-Gc-Rfu-Ha-Rl-LLi4u-SUu0v2opgz-JL8-FEx-Y5-Euy-Xv-A-s.png",
+    "id": 8,
     "title": "TravelBuddy",
     "companyName": "GlobeTrek",
-    "id": 8,
-    "description": "Plan your trips and explore the world.",
+    "image": "https://i.ibb.co.com/TDDrXtpy/images-q-tbn-ANd9-Gc-Rfu-Ha-Rl-LLi4u-SUu0v2opgz-JL8-FEx-Y5-Euy-Xv-A-s.png",
+    "description": "TravelBuddy is your personal travel planner and global explorer. Whether you're booking a weekend getaway or planning a cross-country adventure, TravelBuddy helps you organize every detail. Discover destinations, compare flights and hotels, and build custom itineraries. The app includes travel guides, local tips, and cultural insights to enrich your journey. You can track expenses, save favorite spots, and access offline maps. TravelBuddy also features weather forecasts, currency converters, and emergency contact tools. With 32,000 downloads and a 4.3 rating, it’s a must-have for travelers who value convenience, discovery, and peace of mind.",
     "size": 55,
     "reviews": 220,
     "ratingAvg": 4.3,
@@ -144,11 +145,11 @@
     ]
   },
   {
-    "image": "https://i.pinimg.com/736x/72/2c/32/722c322bd755aea6d49d818695a18c05.jpg",
+    "id": 9,
     "title": "MusicWave",
     "companyName": "SoundLab",
-    "id": 9,
-    "description": "Stream and discover new music.",
+    "image": "https://i.pinimg.com/736x/72/2c/32/722c322bd755aea6d49d818695a18c05.jpg",
+    "description": "MusicWave is your gateway to endless musical discovery. Stream your favorite songs, explore new genres, and follow trending artists with ease. The app features curated playlists, mood-based stations, and personalized recommendations powered by smart algorithms. You can download tracks for offline listening, create custom playlists, and share music with friends. MusicWave supports high-quality audio and seamless playback across devices. With a vibrant community and regular updates, it’s perfect for music lovers of all ages. With 45,000 downloads and a 4.5 rating, MusicWave brings rhythm to your routine and soul to your screen.",
     "size": 50,
     "reviews": 260,
     "ratingAvg": 4.5,
@@ -162,11 +163,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=10",
+    "id": 10,
     "title": "Foodies",
     "companyName": "YumTech",
-    "id": 10,
-    "description": "Discover and order delicious food.",
+    "image": "https://picsum.photos/200/300?random=10",
+    "description": "Foodies connects you to the best flavors around. Discover nearby restaurants, browse menus, read reviews, and order food with just a few taps. Whether you're craving street snacks or gourmet meals, Foodies makes it easy to satisfy your appetite. The app includes filters for cuisine, dietary preferences, and delivery time. You can track orders, save favorite dishes, and earn rewards with every purchase. Foodies also features exclusive deals, loyalty programs, and seasonal specials. With 28,000 downloads and a 4.4 rating, it’s the ultimate companion for food lovers and busy eaters alike.",
     "size": 30,
     "reviews": 180,
     "ratingAvg": 4.4,
@@ -180,11 +181,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=11",
+    "id": 11,
     "title": "BudgetBuddy",
     "companyName": "FinTech",
-    "id": 11,
-    "description": "Manage your finances smarter.",
+    "image": "https://picsum.photos/200/300?random=11",
+    "description": "BudgetBuddy helps you take control of your finances with smart tools and simple insights. Track your income and expenses, set savings goals, and analyze spending habits with easy-to-read charts. The app supports multiple currencies, categories, and recurring transactions. You can receive budgeting tips, alerts for overspending, and monthly summaries to stay on track. BudgetBuddy also includes secure cloud backup and offline access. With 20,000 downloads and a 4.2 rating, it’s ideal for students, professionals, and families who want to manage money wisely and stress-free.",
     "size": 25,
     "reviews": 140,
     "ratingAvg": 4.2,
@@ -198,11 +199,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=12",
+    "id": 12,
     "title": "WeatherNow",
     "companyName": "ClimateTech",
-    "id": 12,
-    "description": "Stay updated with real-time weather info.",
+    "image": "https://picsum.photos/200/300?random=12",
+    "description": "WeatherNow keeps you informed with accurate, real-time weather updates tailored to your location. Whether you're planning a trip, heading to work, or just curious about the forecast, WeatherNow delivers hourly and daily predictions with precision. The app includes radar maps, severe weather alerts, and air quality indexes. You can customize notifications for rain, heatwaves, or storms, and view sunrise/sunset times. Its lightweight design ensures fast loading and minimal battery usage. With 15,000 downloads and a 4.1 rating, WeatherNow is a reliable companion for staying ahead of the skies.",
     "size": 15,
     "reviews": 90,
     "ratingAvg": 4.1,
@@ -216,11 +217,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=13",
+    "id": 13,
     "title": "MindRelax",
     "companyName": "WellnessApps",
-    "id": 13,
-    "description": "Meditation and relaxation at your fingertips.",
+    "image": "https://picsum.photos/200/300?random=13",
+    "description": "MindRelax is your pocket sanctuary for stress relief and mental clarity. Explore guided meditations, breathing exercises, and calming soundscapes designed to help you unwind anytime, anywhere. Whether you're dealing with anxiety, insomnia, or burnout, MindRelax offers personalized sessions for every mood and moment. The app includes sleep stories, focus timers, and daily mindfulness challenges. You can track your progress, set reminders, and build a consistent relaxation routine. With 24,000 downloads and a 4.6 rating, MindRelax is a trusted wellness tool for inner peace.",
     "size": 35,
     "reviews": 160,
     "ratingAvg": 4.6,
@@ -234,11 +235,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=14",
+    "id": 14,
     "title": "BookHive",
     "companyName": "ReadMore",
-    "id": 14,
-    "description": "Your personal library in one app.",
+    "image": "https://picsum.photos/200/300?random=14",
+    "description": "BookHive is your personal digital library, offering thousands of books across genres and languages. Whether you're into fiction, non-fiction, self-help, or academic texts, BookHive makes reading accessible and enjoyable. The app features bookmarks, highlights, offline reading, and adjustable fonts for comfort. You can track your reading goals, join book clubs, and explore curated recommendations. BookHive also supports audiobooks and syncs across devices. With 33,000 downloads and a 4.3 rating, it’s a must-have for book lovers and lifelong learners.",
     "size": 40,
     "reviews": 210,
     "ratingAvg": 4.3,
@@ -252,11 +253,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=15",
+    "id": 15,
     "title": "CryptoTrack",
     "companyName": "FinTechLabs",
-    "id": 15,
-    "description": "Monitor your crypto investments easily.",
+    "image": "https://picsum.photos/200/300?random=15",
+    "description": "CryptoTrack helps you monitor your cryptocurrency portfolio with ease and confidence. Track prices, view market trends, and analyze your holdings in real-time. The app supports major coins like Bitcoin, Ethereum, and hundreds more. You can set alerts for price changes, view historical charts, and read the latest crypto news. CryptoTrack also includes secure wallet integration and investment summaries. With 40,000 downloads and a 4.2 rating, it’s a powerful tool for both beginners and seasoned investors.",
     "size": 50,
     "reviews": 230,
     "ratingAvg": 4.2,
@@ -270,11 +271,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=16",
+    "id": 16,
     "title": "EventHub",
     "companyName": "SocialTech",
-    "id": 16,
-    "description": "Find and join local events easily.",
+    "image": "https://picsum.photos/200/300?random=16",
+    "description": "EventHub connects you to local happenings, from concerts and workshops to meetups and festivals. Discover events based on your interests, location, and schedule. The app features RSVP tools, ticket booking, and calendar integration. You can follow organizers, receive event reminders, and share plans with friends. EventHub also includes maps, parking info, and safety updates. With 25,000 downloads and a 4.1 rating, it’s the perfect companion for social explorers and community builders.",
     "size": 30,
     "reviews": 170,
     "ratingAvg": 4.1,
@@ -288,11 +289,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=17",
+    "id": 17,
     "title": "SafeHome",
     "companyName": "SecureTech",
-    "id": 17,
-    "description": "Home security at your fingertips.",
+    "image": "https://picsum.photos/200/300?random=17",
+    "description": "SafeHome puts home security in your hands. Monitor cameras, receive motion alerts, and control smart locks from anywhere. The app supports live streaming, two-way audio, and emergency contact integration. You can set schedules, customize zones, and review footage with cloud storage. SafeHome also includes tips for home safety and device setup guides. With 32,000 downloads and a 4.4 rating, it’s a trusted solution for peace of mind and protection.",
     "size": 45,
     "reviews": 200,
     "ratingAvg": 4.4,
@@ -306,11 +307,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=18",
+    "id": 18,
     "title": "PetPal",
     "companyName": "AnimalCare",
-    "id": 18,
-    "description": "Everything your pet needs in one app.",
+    "image": "https://picsum.photos/200/300?random=18",
+    "description": "PetPal is the ultimate app for pet lovers, offering everything your furry friend needs in one place. Track vet appointments, set feeding reminders, and store medical records securely. Explore pet care tips, training guides, and nutrition plans tailored to your pet’s breed and age. You can connect with local groomers, vets, and pet stores, and even find pet-friendly parks nearby. With 22,000 downloads and a 4.5 rating, PetPal is a trusted companion for responsible pet parenting.",
     "size": 35,
     "reviews": 150,
     "ratingAvg": 4.5,
@@ -324,11 +325,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=19",
+    "id": 19,
     "title": "DailyPlanner",
     "companyName": "LifeTools",
-    "id": 19,
-    "description": "Plan your day and boost productivity.",
+    "image": "https://picsum.photos/200/300?random=19",
+    "description": "DailyPlanner helps you organize your day with clarity and purpose. Create to-do lists, set reminders, and block time for focused work. The app includes priority tagging, calendar sync, and productivity analytics to help you stay on track. You can customize your dashboard, set daily goals, and review weekly progress. With 18,000 downloads and a 4.3 rating, DailyPlanner is perfect for students, professionals, and anyone looking to boost their productivity.",
     "size": 20,
     "reviews": 130,
     "ratingAvg": 4.3,
@@ -342,11 +343,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=20",
+    "id": 20,
     "title": "StudyBuddy",
     "companyName": "EduLab",
-    "id": 20,
-    "description": "Collaborate with friends and study smarter.",
+    "image": "https://picsum.photos/200/300?random=20",
+    "description": "StudyBuddy makes learning collaborative and fun. Connect with classmates, share notes, and create group study sessions. The app includes flashcards, quizzes, and progress tracking to help you prepare for exams. You can set study goals, receive reminders, and earn badges for consistency. With 21,000 downloads and a 4.4 rating, StudyBuddy is ideal for students who want to study smarter, not harder.",
     "size": 25,
     "reviews": 140,
     "ratingAvg": 4.4,
@@ -359,12 +360,12 @@
       { "name": "5 star", "count": 54 }
     ]
   },
-   {
-    "image": "https://picsum.photos/200/300?random=21",
+  {
+    "id": 21,
     "title": "TaskMaster",
     "companyName": "ProductiveX",
-    "id": 21,
-    "description": "Manage your tasks efficiently.",
+    "image": "https://picsum.photos/200/300?random=21",
+    "description": "TaskMaster is your command center for managing tasks efficiently. Organize projects, assign deadlines, and track progress with intuitive tools. The app supports recurring tasks, subtasks, and team collaboration. You can view tasks by priority, category, or timeline. With 25,000 downloads and a 4.3 rating, TaskMaster is built for productivity enthusiasts and project managers alike.",
     "size": 28,
     "reviews": 160,
     "ratingAvg": 4.3,
@@ -378,11 +379,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=22",
+    "id": 22,
     "title": "FitLife",
     "companyName": "HealthWave",
-    "id": 22,
-    "description": "Your personal fitness companion.",
+    "image": "https://picsum.photos/200/300?random=22",
+    "description": "FitLife is your personal fitness companion, helping you stay active and healthy. Track workouts, monitor calories, and set fitness goals with ease. The app includes guided routines, progress charts, and motivational challenges. You can sync with wearables and receive personalized tips based on your activity level. With 35,000 downloads and a 4.5 rating, FitLife is perfect for beginners and fitness enthusiasts alike.",
     "size": 32,
     "reviews": 200,
     "ratingAvg": 4.5,
@@ -396,11 +397,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=23",
+    "id": 23,
     "title": "TravelGo",
     "companyName": "Wanderlust",
-    "id": 23,
-    "description": "Explore destinations worldwide.",
+    "image": "https://picsum.photos/200/300?random=23",
+    "description": "TravelGo helps you explore destinations worldwide with ease. Discover attractions, book accommodations, and build custom itineraries. The app includes travel guides, local tips, and offline maps. You can track expenses, view weather forecasts, and connect with fellow travelers. With 42,000 downloads and a 4.2 rating, TravelGo is your passport to adventure.",
     "size": 55,
     "reviews": 220,
     "ratingAvg": 4.2,
@@ -414,11 +415,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=24",
+    "id": 24,
     "title": "GameSphere",
     "companyName": "FunLabs",
-    "id": 24,
-    "description": "Play and compete with global players.",
+    "image": "https://picsum.photos/200/300?random=24",
+    "description": "GameSphere is your portal to global gaming. Play trending games, join tournaments, and compete with players around the world. The app features leaderboards, achievements, and daily challenges. You can stream gameplay, chat with friends, and discover new titles across genres. With 55,000 downloads and a 4.1 rating, GameSphere is built for fun and competition.",
     "size": 60,
     "reviews": 300,
     "ratingAvg": 4.1,
@@ -432,11 +433,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=25",
+    "id": 25,
     "title": "CookEasy",
     "companyName": "FoodieTech",
-    "id": 25,
-    "description": "Recipes and cooking tips at your fingertips.",
+    "image": "https://picsum.photos/200/300?random=25",
+    "description": "CookEasy brings delicious recipes and cooking tips to your fingertips. Browse step-by-step guides, watch video tutorials, and explore dishes from around the world. The app includes filters for dietary preferences, cooking time, and skill level. You can save favorites, create shopping lists, and share meals with friends. With 28,000 downloads and a 4.4 rating, CookEasy is perfect for home cooks and food explorers.",
     "size": 35,
     "reviews": 180,
     "ratingAvg": 4.4,
@@ -450,11 +451,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=26",
+    "id": 26,
     "title": "PhotoPro",
     "companyName": "PixelWorks",
-    "id": 26,
-    "description": "Professional photo editing app.",
+    "image": "https://picsum.photos/200/300?random=26",
+    "description": "PhotoPro is a professional-grade photo editing app built for creators, photographers, and designers. It offers advanced tools like layer editing, RAW support, AI-based enhancements, and precision retouching. Whether you're adjusting lighting, removing backgrounds, or applying cinematic filters, PhotoPro delivers studio-quality results. The app supports batch editing, high-resolution exports, and seamless social sharing. With 46,000 downloads and a 4.6 rating, PhotoPro is a top choice for mobile photo professionals.",
     "size": 45,
     "reviews": 250,
     "ratingAvg": 4.6,
@@ -468,11 +469,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=27",
+    "id": 27,
     "title": "ShopSmart",
     "companyName": "RetailKing",
-    "id": 27,
-    "description": "Smart shopping made simple.",
+    "image": "https://picsum.photos/200/300?random=27",
+    "description": "ShopSmart makes online shopping smarter and more personalized. Discover deals, compare prices, and track your favorite products across multiple stores. The app features AI-powered recommendations, secure checkout, and real-time delivery tracking. You can set price alerts, browse curated collections, and access exclusive discounts. With 37,000 downloads and a 4.3 rating, ShopSmart is ideal for savvy shoppers who want convenience and savings.",
     "size": 40,
     "reviews": 210,
     "ratingAvg": 4.3,
@@ -486,11 +487,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=28",
+    "id": 28,
     "title": "MusicFlow",
     "companyName": "SoundWave",
-    "id": 28,
-    "description": "Stream and discover trending music.",
+    "image": "https://picsum.photos/200/300?random=28",
+    "description": "MusicFlow is your gateway to trending music and fresh sounds. Stream high-quality tracks, explore curated playlists, and discover emerging artists across genres. The app includes offline listening, smart recommendations, and social sharing features. You can follow artists, save favorites, and enjoy mood-based stations. With 50,000 downloads and a 4.5 rating, MusicFlow is perfect for music lovers who want variety and vibe.",
     "size": 50,
     "reviews": 270,
     "ratingAvg": 4.5,
@@ -504,11 +505,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=29",
+    "id": 29,
     "title": "NewsDaily",
     "companyName": "InfoTech",
-    "id": 29,
-    "description": "Latest news at a glance.",
+    "image": "https://picsum.photos/200/300?random=29",
+    "description": "NewsDaily delivers the latest headlines and breaking stories in a clean, easy-to-read format. Customize your feed by category, region, or interest. The app includes push alerts, live coverage, and expert analysis. You can bookmark articles, share updates, and explore trending topics. With 20,000 downloads and a 4.1 rating, NewsDaily is a reliable source for staying informed on the go.",
     "size": 20,
     "reviews": 120,
     "ratingAvg": 4.1,
@@ -522,11 +523,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=30",
+    "id": 30,
     "title": "MindSpace",
     "companyName": "WellnessPro",
-    "id": 30,
-    "description": "Meditation and mindfulness for everyone.",
+    "image": "https://picsum.photos/200/300?random=30",
+    "description": "MindSpace brings meditation and mindfulness to everyone. Explore guided sessions, breathing exercises, and calming soundscapes designed to reduce stress and improve focus. The app includes sleep stories, mood tracking, and daily wellness goals. You can personalize your journey and track progress over time. With 30,000 downloads and a 4.6 rating, MindSpace is a peaceful companion for mental well-being.",
     "size": 30,
     "reviews": 180,
     "ratingAvg": 4.6,
@@ -540,11 +541,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=31",
+    "id": 31,
     "title": "BookWorld",
     "companyName": "ReadTech",
-    "id": 31,
-    "description": "Digital library for avid readers.",
+    "image": "https://picsum.photos/200/300?random=31",
+    "description": "BookWorld is a digital library for avid readers. Browse thousands of titles across genres, languages, and formats. The app supports offline reading, bookmarks, highlights, and adjustable fonts. You can track your reading goals, join book clubs, and explore curated recommendations. With 35,000 downloads and a 4.4 rating, BookWorld is a must-have for bookworms and lifelong learners.",
     "size": 40,
     "reviews": 220,
     "ratingAvg": 4.4,
@@ -558,11 +559,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=32",
+    "id": 32,
     "title": "CryptoMonitor",
     "companyName": "FinLab",
-    "id": 32,
-    "description": "Track your cryptocurrency portfolio.",
+    "image": "https://picsum.photos/200/300?random=32",
+    "description": "CryptoMonitor helps you track your cryptocurrency portfolio with precision. View live prices, market trends, and historical charts for major coins and tokens. The app includes portfolio summaries, price alerts, and news updates. You can customize watchlists and sync across devices. With 42,000 downloads and a 4.3 rating, CryptoMonitor is a powerful tool for crypto investors and enthusiasts.",
     "size": 50,
     "reviews": 250,
     "ratingAvg": 4.3,
@@ -576,11 +577,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=33",
+    "id": 33,
     "title": "EventFinder",
     "companyName": "SocialHub",
-    "id": 33,
-    "description": "Discover events near you.",
+    "image": "https://picsum.photos/200/300?random=33",
+    "description": "EventFinder helps you discover events happening around you. From concerts and workshops to meetups and festivals, explore what's trending in your city. The app includes RSVP tools, ticket booking, and calendar sync. You can follow organizers, receive updates, and share plans with friends. With 26,000 downloads and a 4.2 rating, EventFinder is your social guide to local experiences.",
     "size": 30,
     "reviews": 170,
     "ratingAvg": 4.2,
@@ -594,11 +595,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=34",
+    "id": 34,
     "title": "SafeGuard",
     "companyName": "SecureHome",
-    "id": 34,
-    "description": "Home security and surveillance.",
+    "image": "https://picsum.photos/200/300?random=34",
+    "description": "SafeGuard is your trusted solution for home security and surveillance. Monitor live camera feeds, receive motion alerts, and control smart locks remotely. The app supports two-way audio, cloud storage for recordings, and customizable security zones. You can schedule routines, integrate with smart home devices, and get notified of unusual activity instantly. With 33,000 downloads and a 4.5 rating, SafeGuard offers peace of mind and protection for every household.",
     "size": 45,
     "reviews": 200,
     "ratingAvg": 4.5,
@@ -612,11 +613,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=35",
+    "id": 35,
     "title": "PetCare",
     "companyName": "AnimalFriends",
-    "id": 35,
-    "description": "All-in-one app for pet lovers.",
+    "image": "https://picsum.photos/200/300?random=35",
+    "description": "PetCare is an all-in-one app designed for pet lovers. Track vet appointments, vaccinations, and grooming schedules with ease. Discover pet care tips, training guides, and nutrition plans tailored to your pet’s breed. You can connect with local vets, pet stores, and grooming services. The app also includes a pet diary, emergency contacts, and reminders for feeding and medication. With 22,000 downloads and a 4.4 rating, PetCare is your digital companion for happy, healthy pets.",
     "size": 35,
     "reviews": 150,
     "ratingAvg": 4.4,
@@ -630,11 +631,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=36",
+    "id": 36,
     "title": "PlanDay",
     "companyName": "LifeOrganize",
-    "id": 36,
-    "description": "Plan your day and stay productive.",
+    "image": "https://picsum.photos/200/300?random=36",
+    "description": "PlanDay helps you structure your day for maximum productivity. Create to-do lists, set reminders, and block time for focused work. The app includes daily planners, goal tracking, and progress analytics. You can sync with calendars, customize your dashboard, and receive motivational nudges. With 18,000 downloads and a 4.3 rating, PlanDay is perfect for students, professionals, and anyone seeking better time management.",
     "size": 25,
     "reviews": 130,
     "ratingAvg": 4.3,
@@ -648,11 +649,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=37",
+    "id": 37,
     "title": "StudyMate",
     "companyName": "EduCompanion",
-    "id": 37,
-    "description": "Collaborate and study with friends.",
+    "image": "https://picsum.photos/200/300?random=37",
+    "description": "StudyMate makes learning collaborative and effective. Connect with classmates, share notes, and create group study sessions. The app includes flashcards, quizzes, and progress tracking to help you prepare for exams. You can set study goals, receive reminders, and earn badges for consistency. With 21,000 downloads and a 4.4 rating, StudyMate is ideal for students who want to study smarter, together.",
     "size": 30,
     "reviews": 140,
     "ratingAvg": 4.4,
@@ -666,11 +667,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=38",
+    "id": 38,
     "title": "QuickNotes",
     "companyName": "NoteTech",
-    "id": 38,
-    "description": "Take notes and organize your ideas.",
+    "image": "https://picsum.photos/200/300?random=38",
+    "description": "QuickNotes is your go-to app for capturing ideas and organizing thoughts. Create notes, checklists, and reminders with a clean, distraction-free interface. The app supports voice input, tagging, and cloud sync across devices. You can organize notes by category, pin important items, and search instantly. With 15,000 downloads and a 4.2 rating, QuickNotes is perfect for students, creatives, and professionals on the move.",
     "size": 20,
     "reviews": 110,
     "ratingAvg": 4.2,
@@ -684,11 +685,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=39",
+    "id": 39,
     "title": "MovieMania",
     "companyName": "CinemaX",
-    "id": 39,
-    "description": "Stream latest movies and shows.",
+    "image": "https://picsum.photos/200/300?random=39",
+    "description": "MovieMania brings the latest movies and shows to your fingertips. Stream HD content, explore trending titles, and build your watchlist. The app includes trailers, reviews, and personalized recommendations. You can download for offline viewing, cast to TV, and set reminders for upcoming releases. With 50,000 downloads and a 4.3 rating, MovieMania is your entertainment hub for binge-worthy content.",
     "size": 60,
     "reviews": 300,
     "ratingAvg": 4.3,
@@ -702,11 +703,11 @@
     ]
   },
   {
-    "image": "https://picsum.photos/200/300?random=40",
+    "id": 40,
     "title": "WorkoutPro",
     "companyName": "FitnessTech",
-    "id": 40,
-    "description": "Your personal workout companion.",
+    "image": "https://picsum.photos/200/300?random=40",
+    "description": "WorkoutPro is your personal fitness trainer on the go. Access guided workouts, track progress, and set goals for strength, cardio, or flexibility. The app includes timers, exercise demos, and motivational challenges. You can sync with wearables, log nutrition, and view performance analytics. With 33,000 downloads and a 4.5 rating, WorkoutPro is ideal for beginners and fitness enthusiasts alike.",
     "size": 45,
     "reviews": 200,
     "ratingAvg": 4.5,

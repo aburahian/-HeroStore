@@ -50,7 +50,7 @@ const AppDetails = () => {
     updatedInstallationData(app);
   };
   return (
-    <div className="bg-[#e0dfdf]">
+    <div className="bg-[#e0dfdf] px-3">
       <div className="max-w-7xl mx-auto pb-8">
         <div className=" p-6 space-y-8 pt-6 border-b ">
           <div className="flex flex-col md:flex-row items-center gap-6">
@@ -117,7 +117,7 @@ const AppDetails = () => {
             </BarChart>
           </ResponsiveContainer>
         </div>
-        <div>
+        <div >
           <h3 className="text-xl font-semibold mb-2">Description</h3>
           <p className="text-gray-700 leading-relaxed">{description}</p>
         </div>
