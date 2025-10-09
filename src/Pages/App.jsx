@@ -13,7 +13,7 @@ const App = () => {
     setTimeout(() => {
       setSearch(value);
       setSearchLoading(false);
-    }, 500);
+    }, 300);
   };
   const trim = search.trim().toLocaleLowerCase();
   if (loading) return <Loader></Loader>;
