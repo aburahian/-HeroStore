@@ -3,8 +3,8 @@ import React, { useState } from "react";
 import InstallationCard from "./InstallationCard";
 
 import { toast } from "react-toastify";
-import { loadInstallationData } from "../utils/localData,js";
-import { removeFromInstallation } from "../utils/localData,js";
+import { loadInstallationData } from "../utils/localData.js";
+import { removeFromInstallation } from "../utils/localData.js";
 
 const Installation = () => {
   const [installation, setInstallation] = useState(() =>
@@ -31,7 +31,7 @@ const Installation = () => {
       <div className="max-w-7xl mx-auto">
         <div className="text-center pt-11 ">
           <h1 className="text-5xl font-bold mb-5">Your Installed Apps</h1>
-          <p className="text-[$627382] mb-5">
+          <p className="text-[#627382] mb-5">
             Explore All Trending Apps on the Market developed by us.
           </p>
         </div>

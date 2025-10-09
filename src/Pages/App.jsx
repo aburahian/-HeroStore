@@ -1,22 +1,32 @@
 import React, { useState } from "react";
 import useAppData from "../Hook/useAppData";
 import AppCards from "./AppCards";
+import Loader from "../Component/Loader/Loader";
 
 const App = () => {
   const { appData, loading, error } = useAppData();
   const [search, setSearch] = useState("");
+  const [searchLoading, setSearchLoading] = useState(false);
+  const handleSearch = (e) => {
+    const value = e.target.value;
+    setSearchLoading(true);
+    setTimeout(() => {
+      setSearch(value);
+      setSearchLoading(false);
+    }, 500);
+  };
   const trim = search.trim().toLocaleLowerCase();
+  if (loading) return <Loader></Loader>;
+  if (error) return <p className="text-center py-10 text-red-600">{error}</p>;
   const searchApp = trim
     ? appData?.filter((app) => app?.title?.toLocaleLowerCase().includes(trim))
     : appData;
-  if (loading) return <p className="text-center py-10 text-xl">Loading...</p>;
-  if (error) return <p className="text-center py-10 text-red-600">{error}</p>;
   return (
     <div className=" bg-[#e0dfdf] pb-7">
       <div className="max-w-7xl mx-auto">
         <div className="text-center pt-11 ">
           <h1 className="text-5xl font-bold mb-5">Our All Applications</h1>
-          <p className="text-[$627382] mb-5">
+          <p className="text-[#627382] mb-5">
             Explore All Apps on the Market developed by us. We code for
             Millions.
           </p>
@@ -45,7 +55,7 @@ const App = () => {
               </svg>
               <input
                 value={search}
-                onChange={(e) => setSearch(e.target.value)}
+                onChange={(e) => handleSearch(e)}
                 type="search"
                 required
                 placeholder="Search"
@@ -53,15 +63,20 @@ const App = () => {
             </label>
           </div>
         </div>
-        <div className="grid md:grid-cols-4 gap-4  mx-7">
-          {searchApp.length === 0 ? (
-            <p className="col-span-full text-center text-3xl font-bold text-gray-600">
-              No App Found
-            </p>
-          ) : (
-            searchApp.map((app) => <AppCards key={app.id} app={app}></AppCards>)
-          )}
-        </div>
+
+        {searchLoading ? (
+          <Loader />
+        ) : (
+          <div className="grid md:grid-cols-4 gap-4 mx-7">
+            {searchApp.length === 0 ? (
+              <p className="col-span-full text-center text-3xl font-bold text-gray-600">
+                No App Found
+              </p>
+            ) : (
+              searchApp.map((app) => <AppCards key={app.id} app={app} />)
+            )}
+          </div>
+        )}
       </div>
     </div>
   );

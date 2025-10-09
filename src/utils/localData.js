@@ -15,9 +15,10 @@ export const updatedInstallationData = (app) => {
 
   try {
     const isDuplicate = installation.some(p => p.id === app.id)
-    if (isDuplicate) return toast('Already Installed')
+    if (isDuplicate) return toast(`${app.title}  already Installed`)
     const updatedInstallation = [...installation, app]
     localStorage.setItem('installation', JSON.stringify(updatedInstallation))
+    toast.success(`${app.title} installed successfully!`);
   } catch (err) {
     console.log(err)
   }

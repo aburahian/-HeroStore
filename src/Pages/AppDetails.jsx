@@ -10,9 +10,9 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
-import { toast } from "react-toastify";
-import { updatedInstallationData } from "../utils/localData,js";
 
+import { updatedInstallationData } from "../utils/localData";
+import Loader from "../Component/Loader/Loader";
 
 const AppDetails = () => {
   const { id } = useParams();
@@ -20,9 +20,19 @@ const AppDetails = () => {
   const [installed, setInstalled] = useState(false);
   const app = appData.find((ap) => String(ap.id) === id);
 
-  if (loading) return <p>Loading.......</p>;
+  if (loading) return <Loader></Loader>;
   if (!app && !loading)
-    return <p className="text-center py-10 text-red-500">App not found.</p>;
+    return (
+      <div className="flex flex-col items-center justify-center h-64">
+        <h2 className="text-2xl font-bold mb-2 text-red-500">App Not Found</h2>
+        <p className="text-gray-500">
+          The app you are looking for does not exist.
+        </p>
+        <Link to="/" className="mt-4 text-blue-500 underline">
+          Go Back
+        </Link>
+      </div>
+    );
 
   const {
     image,
@@ -37,8 +47,7 @@ const AppDetails = () => {
   } = app || {};
   const handleInstall = () => {
     setInstalled(true);
-    toast.success(`${app.title} installed successfully!`);
-    updatedInstallationData(app)
+    updatedInstallationData(app);
   };
   return (
     <div className="bg-[#e0dfdf]">
@@ -88,7 +97,7 @@ const AppDetails = () => {
                 disabled={installed}
                 className="mt-4 px-6 py-2 bg-green-600 text-white font-semibold rounded-lg hover:bg-green-700 transition"
               >
-                 {installed ? "Installed" : "Install Now"} ({size} MB)
+                {installed ? "Installed" : "Install Now"} ({size} MB)
               </button>
             </div>
           </div>

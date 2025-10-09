@@ -14,7 +14,6 @@ export const Router=createBrowserRouter([
         children:[
             {   
                 index:true,
-                path:'/',
                 element:<Home></Home>
             },
             {   

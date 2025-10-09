@@ -7,7 +7,7 @@ const InstallationCard = ({ app,handleUninstall }) => {
 
   return (
     <div className="bg-white p-3.5 rounded-xl mt-9">
-      <div className="flex justify-between items-center">
+      <div className="flex  flex-col md:flex-row  justify-between items-center">
         <div className="flex gap-4">
           <div className="">
             <img className="w-14 h-14" src={image} />
