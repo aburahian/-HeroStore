@@ -5,13 +5,13 @@ import { ArrowBigDownDash, Github, House, LayoutPanelLeft } from "lucide-react";
 const Navbar = () => {
     const link=<>
           <li>
-              <NavLink className={({isActive})=>isActive?"border-b-2":""} to={'/'}><House></House> Home</NavLink>
+              <NavLink className={({isActive})=>isActive?"border-b-2 font-bold":""} to={'/'}><House></House> Home</NavLink>
             </li>
           <li>
-              <NavLink className={({isActive})=>isActive?"border-b-2":""} to={'/app'}><LayoutPanelLeft></LayoutPanelLeft> Apps</NavLink>
+              <NavLink className={({isActive})=>isActive?"border-b-2 font-bold":""} to={'/app'}><LayoutPanelLeft></LayoutPanelLeft> Apps</NavLink>
             </li>
           <li>
-              <NavLink className={({isActive})=>isActive?"border-b-2":""} to={'/installation'}><ArrowBigDownDash></ArrowBigDownDash> Installation</NavLink>
+              <NavLink className={({isActive})=>isActive?"border-b-2 font-bold":""} to={'/installation'}><ArrowBigDownDash></ArrowBigDownDash> Installation</NavLink>
             </li>
             
             
